@@ -48,6 +48,13 @@
 - **Frontend**: `JavaScript`, `Node.js`, `Vite`, `Bootstrap`
 - **Интеграции**: `Yandex Maps JavaScript API`, `Yandex HTTP Geocoder`, `Яндекс Метрика`
 
+## Команда проекта
+
+- **Igor Kalinin** ([@NerdySnake6](https://github.com/NerdySnake6)) — Backend, DevOps, архитектура
+- **Leonid Tots** ([@huksleva](https://github.com/huksleva)) — Frontend, UI/UX, интеграция API
+
+[Отчёт о командной работе и процессе разработки](Отчёт%20по%20командной%20работе/Отчёт%20по%20командной%20работе.md)
+
 ## Структура проекта
 
 - `backend/` — API, модели, миграции и доступ к базе данных
